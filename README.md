@@ -4,6 +4,14 @@ Turn an Android phone or tablet into a wireless Bluetooth game controller for PC
 
 [Download the signed Android APK](https://github.com/RRSlider/OCEAN-Gamepad/releases/latest/download/OCEAN-Gamepad.apk) · [Release history](https://github.com/RRSlider/OCEAN-Gamepad/releases)
 
+## What you can customize
+
+- 30 gamepad layouts and a keyboard-based PC Shooter profile, with touch editing, JSON layout sharing and named game presets.
+- Adjustable stick response, tablet spacing, gyro steering, programmable touch surfaces and local vibration.
+- A local input tester, Bluetooth submission diagnostics, edge protection and optional dimming.
+
+Start with **Tune → Local input test** to check controls without sending test presses to your computer. Exit test before starting a game. For game-driven vibration, see the experimental limitations below.
+
 ## Connect
 
 1. Use Android 12 or newer with Bluetooth HID Device support and a computer with classic Bluetooth. Install the APK, launch in landscape, enable Bluetooth and grant Nearby devices.
@@ -78,3 +86,19 @@ For developers, output 5 carries an actuator mask, four magnitudes (0–100), du
 - **Tune → Stick response and tablet spacing** offers three stick curves and optional minimum output beyond the dead zone. Wide and Split use available side margins. The editor always shows the centered layout.
 - In the editor tap a control for individual opacity. Remappable buttons support Turbo (hold to repeat) or Toggle (tap again to release). T and L markers identify repeat and latch controls. Opening Tune releases held controls. Use these options only where the game permits.
 - Layout JSON includes button opacity and behavior. Older layouts still import. Review imported controls before saving. Named presets remain on this device.
+
+## 1.0.0 · Test your controls and tune your display
+
+- **Tune → Local input test** shows live stick coordinates, D-pad direction, triggers and a hexadecimal button mask. Test touches stay on the phone. Exit test to resume Bluetooth input.
+- **Tune → Display and touch** offers a black background, optional rejection of touches starting within 8 dp of the pad edge and idle dimming after 30 seconds, one minute or three minutes. These options are off by default. Dimming affects only the Gamepad window.
+- **Tune → Bluetooth diagnostics** shows submissions accepted and rejected by Android and the mean time spent submitting a report. This is a local measurement. It cannot measure delivery to a game.
+- **Tune → Setup help** covers pairing, older games and cached device layouts.
+
+The standard Bluetooth profile remains the default. Experimental feedback is optional. Do not rely on Steam rumble or a host battery indicator.
+
+### Tested on Android 15 and Linux
+
+- Physical Moto G7 Power over Bluetooth with the display off. Automated touch checks covered all 31 profiles, simultaneous sticks and buttons, release to neutral, layout round trips, presets, turbo, toggle and local test isolation. Steering used simulated angles during this run.
+- Steam mapped the controller. A small DOSBox joystick probe detected button input. These checks cover recognition and input, not a full playthrough or every emulator.
+- In one 100-event test the median from injected Android touch dispatch to Linux input was 19.52 ms, with 95% at or below 27.24 ms and a maximum of 51.76 ms. This excludes physical touchscreen scanning, game logic and rendering. Results vary by host and radio conditions.
+- Physical tablet ergonomics and host-generated rumble remain unverified.
