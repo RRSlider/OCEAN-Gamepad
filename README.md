@@ -25,3 +25,11 @@ Nine layouts with previews, favorites and last-selection recall. Xbox Series and
 ## 0.4.0 · Retro controllers
 
 The Retro tab adds Atari 2600, NES, Game Boy, Game Boy Advance, SNES, Genesis three and six button, Saturn, Dreamcast, Nintendo 64, GameCube and PlayStation layouts. Use Steam Input or the emulator's mapping menu to assign the generic gamepad controls. Six-button layouts map A/B/C to A/B/LB and X/Y/Z to X/Y/RB. The Nintendo 64 C cluster uses the right stick. GameCube uses the right stick for C and RB for Z. Simplified profiles intentionally omit unused controls.
+
+## 0.5.0 · Arcade and specialty layouts
+
+Nine new profiles bring the total to 30. Arcade curve and Arcade straight use a stick and six action buttons. Fightpad uses a D-pad. Leverless supports diagonal combinations and cancels opposing directions. Pong and Racing steer with the left horizontal axis. Drag along the top half of the wheel. Racing pedals and Flight thrust vary with vertical position. Rhythm offers six lanes. Trackball translates swipe movement to the left stick.
+
+These use standard gamepad inputs. Bind axes and buttons in your game or emulator as needed. The wheel uses touch, and Trackball does not send mouse events.
+
+Controller previews and play surfaces now use profile-specific colors. Pressed controls have a bright outline. Layout spacing is checked for collisions.
