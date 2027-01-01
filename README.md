@@ -71,3 +71,10 @@ Tested on a Moto G7 Power and Linux with Steam. Tests covered a segment of Touho
 - **Compatibility limitation** — this is experimental protocol support. On our paired Linux PC the cached standard descriptor remained active. Steam recognized ordinary input, but game-driven rumble and PC battery display were not verified. Leave extra reports off for normal play. Enabling them requires Stop and reopen. Re-pairing may be needed and does not guarantee host support.
 
 For developers, output 5 carries an actuator mask, four magnitudes (0–100), duration in 10 ms units and two reserved timing bytes. Delay and repeat are ignored. Input 6 returns battery percentage on request. This is not a complete force-feedback driver.
+
+## 0.9.0 · Game presets and tablet controls
+
+- **Tune → Game presets** saves a named copy of the layout, mappings, output mode, steering, touch surfaces, trigger mode and stick settings. Select it manually before playing. Loading updates that controller's saved layout, global dead zone and trigger preference. Save your current setup first.
+- **Tune → Stick response and tablet spacing** offers three stick curves and optional minimum output beyond the dead zone. Wide and Split use available side margins. The editor always shows the centered layout.
+- In the editor tap a control for individual opacity. Remappable buttons support Turbo (hold to repeat) or Toggle (tap again to release). T and L markers identify repeat and latch controls. Opening Tune releases held controls. Use these options only where the game permits.
+- Layout JSON includes button opacity and behavior. Older layouts still import. Review imported controls before saving. Named presets remain on this device.
