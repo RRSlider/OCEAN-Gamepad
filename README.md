@@ -21,3 +21,7 @@ Test setup uses Android 15, Linux, Steam and SDL. Performance depends on the pho
 ## 0.3.0 · Modern controller library
 
 Nine layouts with previews, favorites and last-selection recall. Xbox Series and Xbox 360 use offset sticks. DualSense, DualShock 4 and DualShock 3 use symmetric sticks and symbols. Switch Pro swaps face positions. Steam Controller uses a directional disc and right analog disc. Steam Deck places both sticks high. D-pad first favors directional play. Pad-shaped controls send joystick, D-pad or button inputs.
+
+## 0.4.0 · Retro controllers
+
+The Retro tab adds Atari 2600, NES, Game Boy, Game Boy Advance, SNES, Genesis three and six button, Saturn, Dreamcast, Nintendo 64, GameCube and PlayStation layouts. Use Steam Input or the emulator's mapping menu to assign the generic gamepad controls. Six-button layouts map A/B/C to A/B/LB and X/Y/Z to X/Y/RB. The Nintendo 64 C cluster uses the right stick. GameCube uses the right stick for C and RB for Z. Simplified profiles intentionally omit unused controls.
