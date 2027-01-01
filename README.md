@@ -14,7 +14,7 @@ Turn an Android phone or tablet into a wireless Bluetooth game controller for PC
 
 ## Compatibility and privacy
 
-These are original touchscreen layouts based on familiar control arrangements. The 30 gamepad profiles use the same Bluetooth HID gamepad report. The optional PC Shooter layout uses the paired keyboard interface. Profile names describe controls and do not imply affiliation, console compatibility or support for proprietary hardware features. There is no hardware authentication, adaptive resistance, gyro, host rumble or native console protocol. The app sends inputs to the selected host. It stores preferences and the last host locally, requests no Internet permission and includes no PC software.
+These are original touchscreen layouts based on familiar control arrangements. The 30 gamepad profiles use the same Bluetooth HID gamepad report. The optional PC Shooter layout uses the paired keyboard interface. Profile names describe controls and do not imply affiliation, console compatibility or support for proprietary hardware features. Tune offers sensor steering and keyboard output. Host vibration is experimental and depends on the host. There is no hardware authentication, adaptive resistance or native console protocol. The app sends inputs to the selected host. It stores preferences and the last host locally, requests no Internet permission and includes no PC software.
 
 Test setup uses Android 15, Linux, Steam and SDL. Performance depends on the phone, radio environment and game. This repository distributes signed APKs and documentation.
 
@@ -63,3 +63,11 @@ Open **Tune** beside the connection status. Motion and surface settings follow t
 - **Launcher keys** send Tab, Enter or Esc without disconnecting the controller. Start Gamepad before older games that only discover controllers at startup. Keyboard and mouse events go to the active computer window.
 
 Tested on a Moto G7 Power and Linux with Steam. Tests covered a segment of Touhou 10 Stage 1 in Practice and menu navigation in Balatro. Steering tests used live sensor samples and simulated angles. Physical handling and host-specific game mappings can vary.
+
+## 0.8.0 · Steering curves and Bluetooth lab
+
+- Tune → Gyro steering now offers Linear, Precise center and Quick response. Settings follow the selected controller layout.
+- Tune → Bluetooth lab adds optional experimental output and battery reports. Both standard pairing and local touch feedback work without these extensions. Host vibration defaults to Off, has independent strength and limits each pulse to one second. The packet counter records valid incoming effects.
+- **Compatibility limitation** — this is experimental protocol support. On our paired Linux PC the cached standard descriptor remained active. Steam recognized ordinary input, but game-driven rumble and PC battery display were not verified. Leave extra reports off for normal play. Enabling them requires Stop and reopen. Re-pairing may be needed and does not guarantee host support.
+
+For developers, output 5 carries an actuator mask, four magnitudes (0–100), duration in 10 ms units and two reserved timing bytes. Delay and repeat are ignored. Input 6 returns battery percentage on request. This is not a complete force-feedback driver.
