@@ -14,9 +14,13 @@ Turn an Android phone or tablet into a wireless Bluetooth game controller for PC
 
 ## Compatibility and privacy
 
-These are original touchscreen layouts based on familiar control arrangements. All send one standard Bluetooth HID gamepad report. Profile names describe controls and do not imply affiliation, console compatibility or support for proprietary hardware features. There is no hardware authentication, adaptive resistance, gyro, host rumble or native console protocol. The app sends inputs to the selected host. It stores preferences and the last host locally, requests no Internet permission and includes no PC software.
+These are original touchscreen layouts based on familiar control arrangements. The 30 gamepad profiles use the same Bluetooth HID gamepad report. The optional PC Shooter layout uses the paired keyboard interface. Profile names describe controls and do not imply affiliation, console compatibility or support for proprietary hardware features. There is no hardware authentication, adaptive resistance, gyro, host rumble or native console protocol. The app sends inputs to the selected host. It stores preferences and the last host locally, requests no Internet permission and includes no PC software.
 
 Test setup uses Android 15, Linux, Steam and SDL. Performance depends on the phone, radio environment and game. This repository distributes signed APKs and documentation.
+
+## Release history
+
+See the [current release](https://github.com/RRSlider/OCEAN-Gamepad/releases/latest) for editor controls and keyboard compatibility.
 
 ## 0.3.0 · Modern controller library
 
@@ -33,3 +37,17 @@ Nine new profiles bring the total to 30. Arcade curve and Arcade straight use a 
 These use standard gamepad inputs. Bind axes and buttons in your game or emulator as needed. The wheel uses touch, and Trackball does not send mouse events.
 
 Controller previews and play surfaces now use profile-specific colors. Pressed controls have a bright outline. Layout spacing is checked for collisions.
+
+## 0.6.0 · Layout editor
+
+Choose a controller, open the library again and select Edit. Drag a control to move it. Tap it to change its size, label, color or button assignment. Invalid placements snap back. The top bar includes undo, more options, cancel and save. More offers opacity, hidden controls, reset, JSON export and import. Imported layouts open as a draft for the same profile. Only Save replaces the stored layout. Cancel or Back discards changes.
+
+Edits stay separate for each of the 31 profiles. Sticks, directions, trigger axes and leverless direction buttons keep their input roles. Digital buttons support remapping. Use the original game settings to assign specialized actions. The game receives no input from editor touches.
+
+### PC Shooter
+
+The Arcade tab includes a keyboard profile for older PC games. It sends arrow keys, Z, X, Shift (Focus), Ctrl, Esc, Tab and Enter. Only select this profile when the intended game has focus. These keys have fixed assignments. Unlike the 30 controller layouts, it uses the paired keyboard interface. This can also help with launchers before switching back to a controller profile.
+
+### Tested on Linux
+
+Steam and SDL recognized the Moto G7 Power on Android 15. Game checks include Celeste and Balatro menus in earlier builds and live Stage 1 practice in Mountain of Faith with the Xbox Series layout. Start Gamepad before launching older games that enumerate controllers once. The keyboard profile can operate a launcher without giving up the Bluetooth connection. Not every profile has been evaluated in every game.
