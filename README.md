@@ -51,3 +51,15 @@ The Arcade tab includes a keyboard profile for older PC games. It sends arrow ke
 ### Tested on Linux
 
 Steam and SDL recognized the Moto G7 Power on Android 15. Game checks include Celeste and Balatro menus in earlier builds and live Stage 1 practice in Mountain of Faith with the Xbox Series layout. Start Gamepad before launching older games that enumerate controllers once. The keyboard profile can operate a launcher without giving up the Bluetooth connection. Not every profile has been evaluated in every game.
+
+## 0.7.0 · Steering, touch surfaces and classic PC controls
+
+Open **Tune** beside the connection status. Motion and surface settings follow the current profile.
+
+- **Gyro steering** uses Android's game rotation sensor on compatible devices. Choose Racing or a layout with a left stick. Enable steering, hold the phone centered as the menu closes and turn it like a wheel. Adjust full lock from 20 to 90 degrees or reverse direction. Touching the stick overrides tilt. Returning to the app or closing a dialog recenters steering.
+- **Programmable surfaces** replace compatible sticks with a floating stick, relative swipe aiming, a Bluetooth mouse or a scroll wheel. The Steam Controller layout also supports the left directional disc. Choose a tap action for mouse or scrolling, including no click. Swipe sensitivity is shared by the profile. The default remains Original.
+- **Phone feedback** offers Off, Light, Medium and Strong, optional direction ticks and a test pulse. Strength uses pulse duration and amplitude where available. The Bluetooth profile does not advertise host-controlled force feedback. These are local touch effects.
+- **PC output** switches the current controller to keyboard input for older games. Select Arrows for Z/X or WASD for Space/Enter on A/B. X and Y send Shift and Ctrl. Start sends Enter, Select sends Esc and LB sends Tab. Selecting a different profile or restarting returns to the default output. The dedicated PC Shooter profile keeps its fixed keyboard bindings.
+- **Launcher keys** send Tab, Enter or Esc without disconnecting the controller. Start Gamepad before older games that only discover controllers at startup. Keyboard and mouse events go to the active computer window.
+
+Tested on a Moto G7 Power and Linux with Steam. Tests covered a segment of Touhou 10 Stage 1 in Practice and menu navigation in Balatro. Steering tests used live sensor samples and simulated angles. Physical handling and host-specific game mappings can vary.
